@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found | Classic Graphix</title>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#ebeae7;color:#1f2630;font:400 18px/1.6 Georgia,serif;text-align:center;padding:24px}
+  h1{font:700 34px/1.2 Georgia,serif;margin:0 0 10px}
+  a{color:#0b6f9e;font-weight:700}
+  p{margin:0 0 8px}
+</style>
+</head>
+<body>
+<main>
+  <h1>That page isn't here.</h1>
+  <p>Head back to <a id="home" href="/">Classic Graphix</a>, or call the shop at <a href="tel:+15629400806">562.940.0806</a>.</p>
+</main>
+<script>
+  // On a GitHub project site (user.github.io/Repo/) home is the repo folder, not the domain root.
+  var h = location.hostname, seg = location.pathname.split("/")[1];
+  if (/github\.io$/.test(h) && seg) document.getElementById("home").href = "/" + seg + "/";
+</script>
+</body>
+</html>

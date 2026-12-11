@@ -1,0 +1,5 @@
+# GitHub Pages settings. The site is plain HTML/CSS/JS; this only keeps
+# working files out of the published site (folders starting with _ are skipped too).
+exclude:
+  - README.md
+  - _archive
